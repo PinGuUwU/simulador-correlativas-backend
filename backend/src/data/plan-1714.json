@@ -1,0 +1,447 @@
+{
+  "plan_numero": "17.14",
+  "carrera": "Licenciatura en Sistemas de Información",
+  "materias": [
+    {
+      "codigo": "19054",
+      "nombre": "Competencias Básicas en Informática (2) (7)",
+      "cuatrimestre": "0",
+      "horas_semanales": "8",
+      "horas_totales": "48",
+      "correlativas": []
+    },
+    {
+      "codigo": "39553",
+      "nombre": "Competencias Básicas en Idioma Inglés (equivalente a niveles I y II) (2)",
+      "cuatrimestre": "0",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": []
+    },
+    {
+      "codigo": "14026",
+      "nombre": "Taller Introductorio de Interpretación de Problemas (3)",
+      "cuatrimestre": "0",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": []
+    },
+    {
+      "codigo": "11271",
+      "nombre": "Introducción a la Programación (7)",
+      "cuatrimestre": "1",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": []
+    },
+    {
+      "codigo": "13014",
+      "nombre": "Matemática Básica",
+      "cuatrimestre": "1",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": []
+    },
+    {
+      "codigo": "21256",
+      "nombre": "Introducción a los Sistemas de Información (7)",
+      "cuatrimestre": "2",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "11271"
+      ]
+    },
+    {
+      "codigo": "11274",
+      "nombre": "Sistemas de Información 1 (7)",
+      "cuatrimestre": "2",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "21256"
+      ]
+    },
+    {
+      "codigo": "11256",
+      "nombre": "Programación Estructurada (7)",
+      "cuatrimestre": "2",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "13014"
+      ]
+    },
+    {
+      "codigo": "41407",
+      "nombre": "Organización de Computadoras (7)",
+      "cuatrimestre": "2",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": []
+    },
+    {
+      "codigo": "13021",
+      "nombre": "Algebra Lineal y Geometría",
+      "cuatrimestre": "3",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "13014"
+      ]
+    },
+    {
+      "codigo": "11275",
+      "nombre": "Estructuras de Datos y Algoritmos I (7)",
+      "cuatrimestre": "3",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "13014",
+        "11274"
+      ]
+    },
+    {
+      "codigo": "11258",
+      "nombre": "Sistemas de Información II (7)",
+      "cuatrimestre": "3",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "11256"
+      ]
+    },
+    {
+      "codigo": "13022",
+      "nombre": "Análisis Matemático I",
+      "cuatrimestre": "3",
+      "horas_semanales": "8",
+      "horas_totales": "128",
+      "correlativas": [
+        "13014"
+      ]
+    },
+    {
+      "codigo": "41426",
+      "nombre": "Arquitectura de Computadoras (7)",
+      "cuatrimestre": "3",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "11271",
+        "41407"
+      ]
+    },
+    {
+      "codigo": "11276",
+      "nombre": "Programación Orientada a Objetos (7)",
+      "cuatrimestre": "4",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "11275"
+      ]
+    },
+    {
+      "codigo": "13923",
+      "nombre": "Análisis Matemático II",
+      "cuatrimestre": "4",
+      "horas_semanales": "8",
+      "horas_totales": "128",
+      "correlativas": [
+        "13022"
+      ]
+    },
+    {
+      "codigo": "11259",
+      "nombre": "Sistemas de Información III (7)",
+      "cuatrimestre": "4",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "11258"
+      ]
+    },
+    {
+      "codigo": "11410",
+      "nombre": "Sistemas Operativos (7)",
+      "cuatrimestre": "4",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "41426",
+        "11274"
+      ]
+    },
+    {
+      "codigo": "11083",
+      "nombre": "Estadística y Probabilidad (7)",
+      "cuatrimestre": "4",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "19054",
+        "13022"
+      ]
+    },
+    {
+      "codigo": "14027",
+      "nombre": "Fundamentos de Redes de Datos (7)",
+      "cuatrimestre": "5",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "11410"
+      ]
+    },
+    {
+      "codigo": "11286",
+      "nombre": "Programación en Ambiente Web (7)",
+      "cuatrimestre": "5",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "11276",
+        "11410"
+      ]
+    },
+    {
+      "codigo": "11277",
+      "nombre": "Bases de Datos Relacionales (7)",
+      "cuatrimestre": "5",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "11256",
+        "11275",
+        "11410"
+      ]
+    },
+    {
+      "codigo": "21279",
+      "nombre": "Gestión de Soluciones Innovadoras",
+      "cuatrimestre": "5",
+      "horas_semanales": "3",
+      "horas_totales": "48",
+      "correlativas": [
+        "11258"
+      ]
+    },
+    {
+      "codigo": "11287",
+      "nombre": "Seminario de Integración Profesional",
+      "cuatrimestre": "6",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "11259",
+        "11277",
+        "11286"
+      ]
+    },
+    {
+      "codigo": "11278",
+      "nombre": "Bases de Datos Distribuidas (7)",
+      "cuatrimestre": "6",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "14027",
+        "11277"
+      ]
+    },
+    {
+      "codigo": "14028",
+      "nombre": "Matemática Computacional",
+      "cuatrimestre": "6",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "13923",
+        "11083"
+      ]
+    },
+    {
+      "codigo": "14029",
+      "nombre": "Administración de Redes (7)",
+      "cuatrimestre": "6",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "14027",
+        "14028"
+      ]
+    },
+    {
+      "codigo": "14030",
+      "nombre": "Estructuras de Datos y Algoritmos II",
+      "cuatrimestre": "7",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "11275",
+        "14028"
+      ]
+    },
+    {
+      "codigo": "14031",
+      "nombre": "Teoría de la Computación (7)",
+      "cuatrimestre": "7",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "14028",
+        "11275"
+      ]
+    },
+    {
+      "codigo": "11260",
+      "nombre": "Sistemas de Información IV (7)",
+      "cuatrimestre": "7",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "11259"
+      ]
+    },
+    {
+      "codigo": "11288",
+      "nombre": "Gestión de Datos Masivos (7)",
+      "cuatrimestre": "7",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "11278",
+        "14027",
+        "11083"
+      ]
+    },
+    {
+      "codigo": "14032",
+      "nombre": "Diseño Avanzado de Software (7)",
+      "cuatrimestre": "7",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "14030",
+        "11277"
+      ]
+    },
+    {
+      "codigo": "41429",
+      "nombre": "Sistemas Distribuidos y Programación Paralela (7)",
+      "cuatrimestre": "8",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "14029",
+        "11286"
+      ]
+    },
+    {
+      "codigo": "14034",
+      "nombre": "Modelos de decisión y optimización",
+      "cuatrimestre": "8",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "14028",
+        "14030"
+      ]
+    },
+    {
+      "codigo": "11292",
+      "nombre": "Seguridad Informática (7)",
+      "cuatrimestre": "8",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "14029",
+        "11260"
+      ]
+    },
+    {
+      "codigo": "11289",
+      "nombre": "Inteligencia Artificial (7)",
+      "cuatrimestre": "9",
+      "horas_semanales": "6",
+      "horas_totales": "96",
+      "correlativas": [
+        "13021",
+        "11083",
+        "14030"
+      ]
+    },
+    {
+      "codigo": "14033",
+      "nombre": "Bases de Datos Textuales (7)",
+      "cuatrimestre": "9",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "11288"
+      ]
+    },
+    {
+      "codigo": "21258",
+      "nombre": "Gestión de Proyectos (7)",
+      "cuatrimestre": "9",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "21279"
+      ]
+    },
+    {
+      "codigo": "21257",
+      "nombre": "Aspectos Profesionales y Sociales",
+      "cuatrimestre": "10",
+      "horas_semanales": "3",
+      "horas_totales": "48",
+      "correlativas": [
+        "21279"
+      ]
+    },
+    {
+      "codigo": "11091",
+      "nombre": "Taller de Tesina",
+      "cuatrimestre": "10",
+      "horas_semanales": "4",
+      "horas_totales": "64",
+      "correlativas": [
+        "IX cuatrimestre regular"
+      ]
+    },
+    {
+      "codigo": "-",
+      "nombre": "Prácticas Socio-Técnico-Culturales",
+      "cuatrimestre": "final",
+      "horas_semanales": "-",
+      "horas_totales": "80",
+      "correlativas": [
+        "VI cuatrimestre regular"
+      ]
+    },
+    {
+      "codigo": "-",
+      "nombre": "Actividades Optativas (4) (5) (6) (7)",
+      "cuatrimestre": "final",
+      "horas_semanales": "-",
+      "horas_totales": "150",
+      "correlativas": [
+        "VI cuatrimestre regular",
+        "Correlativas específicas de la actividad académica"
+      ]
+    },
+    {
+      "codigo": "-",
+      "nombre": "Tesina de Grado",
+      "cuatrimestre": "final",
+      "horas_semanales": "-",
+      "horas_totales": "120",
+      "correlativas": [
+        "Todas las actividades académicas"
+      ]
+    }
+  ]
+}
